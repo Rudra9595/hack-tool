@@ -16,7 +16,9 @@ nmap_scan() {
 	echo 'Running Nmap Scan...'
 	read -p "Enter Target IP or Domain: " target
 	nmap -sC -sV "$target"
+
 }
+# here is the directory enumeration function using gobuster, it will ask for the target URL and then run gobuster with a common wordlist to find hidden directories. The results will be displayed in the terminal.
 
 dir_enum() {
 	echo 'Running Gobuster...'
